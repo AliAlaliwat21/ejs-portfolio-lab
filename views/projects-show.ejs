@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= project.title %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="project-show">
+  <h1><%= project.title %></h1>
+
+  <img src="<%= project.image %>" alt="<%= project.title %>">
+
+  <p><%= project.description %></p>
+
+  <p>Status: <%= project.status %></p>
+
+  <h2>Technologies</h2>
+  <% project.technologies.forEach(function(tech) { %>
+    <p><%= tech %></p>
+  <% }) %>
+
+  <h2>Features</h2>
+  <% project.features.forEach(function(feature) { %>
+    <p><%= feature %></p>
+  <% }) %>
+
+  <h2>Reflection</h2>
+  <p><%= project.reflection %></p>
+  <a href="/projects">Back to Projects</a>
+    </div>
+</body>
+</html>
